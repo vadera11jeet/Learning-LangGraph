@@ -1,0 +1,18 @@
+[project]
+name = "langgraph-learning"
+version = "0.1.0"
+description = "Learning LangGraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-openrouter>=0.3.0",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+]
